@@ -36,7 +36,10 @@
       "allowedVersions": {
         "vite-tsconfig-paths>tsconfck>typescript": "6"
       }
-    }
+    },
+    "onlyBuiltDependencies": [
+      "core-js"
+    ]
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.15",
